@@ -12,7 +12,7 @@ Repository for my coursework and weekly tasks in the **MRS (Muslim Revive Skills
 | Week | Folder | Task | Status |
 |---|---|---|---|
 | Week 1 | [`W01-T01_Setup`](./W01-T01_Setup) | Setup Your ML Workspace (Colab, Kaggle, GitHub) | Completed |
-| Week 1 | [`W01-T02_EDA`](./W01-T02_EDA) | Exploratory Data Analysis (EDA) with Charts | Completed |
+| Week 1 | [`W01-T02`](./W01-T02) | Exploratory Data Analysis (EDA) with Charts | Completed |
 
 ## Workflow
 Each task lives in its own folder with:
