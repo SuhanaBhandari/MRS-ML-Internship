@@ -1,9 +1,8 @@
-```markdown
 # Titanic Dataset EDA: Key Insights
 
 This document summarizes the core findings from the Exploratory Data Analysis (EDA) of the Titanic passenger dataset.
 
-## 📊 Summary of Insights
+## Summary of Insights
 
 ### 1. Gender Disparity
 * **Finding**: Females had a significantly higher survival rate (**~74.2%**) compared to males (**~18.9%**).
@@ -24,4 +23,3 @@ This document summarizes the core findings from the Exploratory Data Analysis (E
 ### 5. Embarkation Port Effect
 * **Finding**: Port of embarkation heavily correlated with survival rates.
 * **Context**: Passengers who boarded at **Cherbourg** had the highest survival rate (**~55.3%**), whereas those who boarded at **Queenstown (~38.9%)** and **Southampton (~33.6%)** had lower overall survival odds.
-```
